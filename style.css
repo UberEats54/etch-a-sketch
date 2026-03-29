@@ -1,0 +1,94 @@
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#game{
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center; /* centro horizontal */
+    align-items: center;     /* centro vertical */
+}
+
+h1{
+    text-align: center;
+    font-size: 3.5rem;
+}
+
+#sizebox{
+    height: 6vh;
+    width: 6vw;
+    text-align: center;
+    border: 2px solid black;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+#chckbx{
+    width: 2vw;
+    aspect-ratio: 1/1;
+}
+
+button{
+    margin-left: 1vw;
+    margin-right: 1vw;
+    height: 8vh;
+    width: 8vw;
+    background-color: white;
+    border-radius: 1rem;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+button:hover{
+    border: 5px solid black;
+    font-size: 1.5rem;
+    text-align: center;
+}
+button:active{
+    border: 5px solid black;
+    font-size: 1.3rem;
+}
+
+.lateral{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.choicebtn{
+    margin-bottom: 2vh;
+}
+.choicebtn:active{
+    background-color: hsl(0, 0%, 75%);
+}
+
+#clearbtn{
+    color: aliceblue;
+    background-color: hsl(0, 100%, 62%);
+}
+#clearbtn:active{
+    background-color: hsl(0, 64%, 48%);
+}
+
+#sizebtn{
+    color: aliceblue;
+    background-color: hsl(211, 93%, 65%);
+}
+#sizebtn:active{
+    background-color: hsl(211, 51%, 46%);
+}
+
+#container{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+
+    border: solid;
+    width: 40vw;
+    aspect-ratio: 1/1;
+}
+
+.tiles{
+    user-select: none;
+}
